@@ -1,0 +1,90 @@
+geo,year,age_group,smoking_pct,heavy_drinking_pct
+Alberta,2019,18 to 34 years,18.7,32.8
+Alberta,2019,35 to 49 years,16.6,22.4
+Alberta,2019,50 to 64 years,19.5,15
+Alberta,2020,18 to 34 years,15.8,25.7
+Alberta,2020,35 to 49 years,17.8,21.8
+Alberta,2020,50 to 64 years,15.7,17.9
+Alberta,2021,18 to 34 years,11.9,21.1
+Alberta,2021,35 to 49 years,12.1,17.9
+Alberta,2021,50 to 64 years,16.4,18.3
+British Columbia,2019,18 to 34 years,11.5,27
+British Columbia,2019,35 to 49 years,14.6,20
+British Columbia,2019,50 to 64 years,13.6,20.7
+British Columbia,2020,18 to 34 years,12.1,25.7
+British Columbia,2020,35 to 49 years,11.4,22.3
+British Columbia,2020,50 to 64 years,12.4,15.9
+British Columbia,2021,18 to 34 years,8.2,17.3
+British Columbia,2021,35 to 49 years,12.8,20.8
+British Columbia,2021,50 to 64 years,12.3,16.1
+Manitoba,2019,18 to 34 years,15,32
+Manitoba,2019,35 to 49 years,17.9,18.2
+Manitoba,2019,50 to 64 years,20,24.9
+Manitoba,2020,18 to 34 years,16.5,24.7
+Manitoba,2020,35 to 49 years,22.7,15.3
+Manitoba,2020,50 to 64 years,18.6,18
+Manitoba,2021,18 to 34 years,11.8,21.5
+Manitoba,2021,35 to 49 years,11,15.6
+Manitoba,2021,50 to 64 years,16.4,17.5
+New Brunswick,2019,18 to 34 years,23.1,27.5
+New Brunswick,2019,35 to 49 years,22.8,19.2
+New Brunswick,2019,50 to 64 years,15,22.5
+New Brunswick,2020,18 to 34 years,15.8,28.5
+New Brunswick,2020,35 to 49 years,16.5,23.3
+New Brunswick,2020,50 to 64 years,15.1,21.1
+New Brunswick,2021,18 to 34 years,13,24.1
+New Brunswick,2021,35 to 49 years,18.1,26.8
+New Brunswick,2021,50 to 64 years,13.6,21.8
+Newfoundland and Labrador,2019,18 to 34 years,21.9,33.5
+Newfoundland and Labrador,2019,35 to 49 years,27.9,30.4
+Newfoundland and Labrador,2019,50 to 64 years,23.1,28.2
+Newfoundland and Labrador,2020,18 to 34 years,24.7,27.2
+Newfoundland and Labrador,2020,35 to 49 years,22,28.3
+Newfoundland and Labrador,2020,50 to 64 years,24.5,24.3
+Newfoundland and Labrador,2021,18 to 34 years,16,32.2
+Newfoundland and Labrador,2021,35 to 49 years,17.5,27
+Newfoundland and Labrador,2021,50 to 64 years,13.8,26.3
+Nova Scotia,2019,18 to 34 years,21.6,38.2
+Nova Scotia,2019,35 to 49 years,22.1,23.4
+Nova Scotia,2019,50 to 64 years,23.9,21.8
+Nova Scotia,2020,18 to 34 years,12.6,23.2
+Nova Scotia,2020,35 to 49 years,18.9,21.9
+Nova Scotia,2020,50 to 64 years,16.7,24.4
+Nova Scotia,2021,18 to 34 years,11.8,29.9
+Nova Scotia,2021,35 to 49 years,15.4,23.6
+Nova Scotia,2021,50 to 64 years,21.5,21.1
+Ontario,2019,18 to 34 years,15.5,22.8
+Ontario,2019,35 to 49 years,16.4,19.5
+Ontario,2019,50 to 64 years,17.1,17.6
+Ontario,2020,18 to 34 years,13.3,19.4
+Ontario,2020,35 to 49 years,13.3,18.1
+Ontario,2020,50 to 64 years,14.9,17.3
+Ontario,2021,18 to 34 years,11.3,19.8
+Ontario,2021,35 to 49 years,14.2,17
+Ontario,2021,50 to 64 years,15.4,17.3
+Prince Edward Island,2019,18 to 34 years,24.4,35.5
+Prince Edward Island,2019,35 to 49 years,12.1,26.2
+Prince Edward Island,2019,50 to 64 years,21.3,16.6
+Prince Edward Island,2020,18 to 34 years,17.9,30.9
+Prince Edward Island,2020,50 to 64 years,16.2,22.7
+Prince Edward Island,2021,18 to 34 years,11.7,29.9
+Prince Edward Island,2021,35 to 49 years,16.1,21.2
+Prince Edward Island,2021,50 to 64 years,18.9,21.6
+Quebec,2019,18 to 34 years,21.4,28.2
+Quebec,2019,35 to 49 years,17.2,27.6
+Quebec,2019,50 to 64 years,22,19.5
+Quebec,2020,18 to 34 years,18.5,22.3
+Quebec,2020,35 to 49 years,16.8,24.3
+Quebec,2020,50 to 64 years,18.3,19.2
+Quebec,2021,18 to 34 years,13.2,19.2
+Quebec,2021,35 to 49 years,15.1,21.7
+Quebec,2021,50 to 64 years,19.6,17.6
+Saskatchewan,2019,18 to 34 years,23.9,31.5
+Saskatchewan,2019,35 to 49 years,17.5,23.8
+Saskatchewan,2019,50 to 64 years,17.6,18.5
+Saskatchewan,2020,18 to 34 years,17,26.5
+Saskatchewan,2020,35 to 49 years,14.4,23.6
+Saskatchewan,2020,50 to 64 years,25.7,19.3
+Saskatchewan,2021,18 to 34 years,10.5,22.6
+Saskatchewan,2021,35 to 49 years,16,22.6
+Saskatchewan,2021,50 to 64 years,16.8,16.4
