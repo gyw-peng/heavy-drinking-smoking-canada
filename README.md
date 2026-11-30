@@ -22,6 +22,15 @@ https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310009601
 
 The full export is over 300,000 rows, so it is not included here. You can download it from the link above.
 
+### How the data was prepared (in Excel)
+
+1. Downloaded the full table (300,000+ rows).
+2. Filtered to the 10 provinces, both sexes, ages 18 to 34, 35 to 49 and 50 to 64, and 2019 to 2021.
+3. Kept the two indicators (smoking and heavy drinking) as percentages.
+4. Removed unneeded columns, keeping the point estimates.
+5. Reshaped to one row per province, year, and age group, with both rates as columns.
+6. Checked for gaps (one row missing: Prince Edward Island, 2020, ages 35 to 49) and saved the result as `data/CLEAN_TABLES.csv`.
+
 ## Files
 
 - `data/CLEAN_TABLES.csv`: the cleaned data
